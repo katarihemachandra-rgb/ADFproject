@@ -1,0 +1,15 @@
+{
+	"name": "ADFprojectHC",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "9e7d5655-4a31-420f-baba-d5b05eea0da4",
+		"tenantId": "e49f921d-b208-4b16-8ac8-81df8a8bce8c"
+	}
+}

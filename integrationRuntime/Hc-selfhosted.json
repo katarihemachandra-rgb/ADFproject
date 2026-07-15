@@ -1,0 +1,6 @@
+{
+	"name": "Hc-selfhosted",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}

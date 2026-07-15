@@ -1,0 +1,17 @@
+{
+	"name": "Ls_onprem",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "FileServer",
+		"typeProperties": {
+			"host": "C:\\ADFproject_onprem_files",
+			"userId": "katarihemachandra@outlook.com",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI4YThlMmI3OS1lMWNjLTRmZjAtOGU4NS01NTIzMjRiOWNiNzQiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "Hc-selfhosted",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
